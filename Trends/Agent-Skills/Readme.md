@@ -14,31 +14,31 @@
 
   
 🔨 Lập trình  
-• Superpowers: https://github.com/obra/superpowers
-• gstack: https://github.com/garrytan/gstack
-• Caveman: https://github.com/JuliusBrussee/caveman
-• Ponytail: https://github.com/DietrichGebert/ponytail
-• Codex Plugin: https://github.com/openai/codex-plugin-cc
-• I Have ADHD: https://github.com/ayghri/i-have-adhd 
+• Superpowers: https://github.com/obra/superpowers  
+• gstack: https://github.com/garrytan/gstack  
+• Caveman: https://github.com/JuliusBrussee/caveman  
+• Ponytail: https://github.com/DietrichGebert/ponytail  
+• Codex Plugin: https://github.com/openai/codex-plugin-cc  
+• I Have ADHD: https://github.com/ayghri/i-have-adhd   
   
 🎨 Thiết kế  
-• UI/UX Pro Max: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
-• Taste Skill: https://github.com/leonxlnx/taste-skill
-• Impeccable: https://github.com/pbakaus/impeccable
-• Hyperframes: https://github.com/heygen-com/hyperframes
-• Emil Skills: https://github.com/emilkowalski/skills
-• GSAP Skills: https://github.com/greensock/gsap-skills  
+• UI/UX Pro Max: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill  
+• Taste Skill: https://github.com/leonxlnx/taste-skill  
+• Impeccable: https://github.com/pbakaus/impeccable  
+• Hyperframes: https://github.com/heygen-com/hyperframes  
+• Emil Skills: https://github.com/emilkowalski/skills  
+• GSAP Skills: https://github.com/greensock/gsap-skills    
    
 🔍 Nghiên cứu và công cụ  
-• Skill Creator: https://github.com/anthropics/skills
-• Graphify: https://github.com/Graphify-Labs/graphify
-• Last 30 Days: https://github.com/mvanhorn/last30days-skill
-• Agent Browser: https://github.com/vercel-labs/agent-browser
-• Find Skills: https://github.com/vercel-labs/skills
-• Claude HUD: https://github.com/jarrodwatts/claude-hud  
+• Skill Creator: https://github.com/anthropics/skills  
+• Graphify: https://github.com/Graphify-Labs/graphify  
+• Last 30 Days: https://github.com/mvanhorn/last30days-skill  
+• Agent Browser: https://github.com/vercel-labs/agent-browser  
+• Find Skills: https://github.com/vercel-labs/skills  
+• Claude HUD: https://github.com/jarrodwatts/claude-hud    
   
 📣 Nội dung và marketing  
-• Remotion Skills: https://github.com/remotion-dev/skills
-• Marketing Skills: https://github.com/coreyhaines31/marketingskills
-• Humanizer: https://github.com/blader/humanizer
-• Social Media Skills: https://github.com/charlie947/social-media-skills
+• Remotion Skills: https://github.com/remotion-dev/skills  
+• Marketing Skills: https://github.com/coreyhaines31/marketingskills  
+• Humanizer: https://github.com/blader/humanizer  
+• Social Media Skills: https://github.com/charlie947/social-media-skills  

@@ -1,16 +1,24 @@
 # Agent Skills
 
+- https://github.com/obra/superpowers
+- https://github.com/mattpocock/skills
+- https://github.com/addyosmani/agent-skills
+- https://github.com/Egonex-AI/Understand-Anything
+- https://www.aihero.dev/skills-setup-matt-pocock-skills
 - https://mcpservers.org/vi/agent-skills
 - https://mcpservers.org/vi/agent-skills/anthropic/agent-development
 - https://www.skills.sh/
 - https://www.skills.sh/mattpocock/skills/improve-codebase-architecture
 - https://github.com/obra/superpowers/tree/main/skills
-- https://github.com/obra/superpowers
 - https://skills.pawgrammer.com/skills/superpowers-skills-library
 - https://viblo.asia/p/claude-code20-skills-can-thiet-cho-agenthuong-dan-su-dung-skillssh-ym4008po491
 - https://viblo.asia/p/kham-pha-superpowers-khi-mot-bo-skill-day-ai-ca-mot-quy-trinh-ky-thuat-phan-mem-3RL1BGQ8Vao
 - https://github.com/ComposioHQ/awesome-claude-skills
 - https://viblo.asia/p/minh-da-thu-100-skill-cua-claude-va-day-la-nhung-skill-tot-nhat-ymJXDQdPJkq
+- https://skills.addy.ie/
+- https://agenticskills.io/skills/addy-agent-skills
+- https://understand-anything.com/
+- https://github.com/career-ops-hq/career-ops
 
   
 🔨 Lập trình  
